@@ -233,7 +233,9 @@ function App() {
           <p className="mt-3">{modalDescription}</p>
         </Modal.Body>
       </Modal>
-      <footer>sadasdsdad</footer>
+      <footer className="footer text-center">
+        Azib Tanveer &copy; {new Date().getFullYear()}
+      </footer>
     </div>
   );
 }

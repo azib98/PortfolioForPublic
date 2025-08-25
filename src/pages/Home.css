@@ -36,8 +36,8 @@
 /* Floating shapes */
 .floating-shapes .shape {
   position: absolute;
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height: 50px;
   opacity: 0.6;
   animation: float 6s ease-in-out infinite;
   z-index: 1;
@@ -54,11 +54,11 @@
 .floating-shapes .triangle {
   width: 0;
   height: 0;
-  border-left: 20px solid transparent;
-  border-right: 20px solid transparent;
-  border-bottom: 40px solid #ff6ec7;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 60px solid #ff6ec7;
   top: 40%;
-  left: 60%;
+  left: 70%;
   animation-delay: 2s;
 }
 
