@@ -2,7 +2,8 @@ import React, { useState } from "react";
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
-import Portfolio from "./pages/Portfolio";
+import Portfolio from "./components/Portfolio";
+import Footer from "./components/Footer";
 
 function App() {
   const [showModal, setShowModal] = useState(false);
@@ -21,8 +22,10 @@ function App() {
 
   return (
     <>
-      {/* <Navbar /> */}
-      <Routes>
+      <Home />
+      <Portfolio />
+      <Footer />
+      {/* <Routes>
         <Route path="/" element={<Home />} />
         <Route
           path="/portfolio"
@@ -37,7 +40,7 @@ function App() {
             />
           }
         />
-      </Routes>
+      </Routes> */}
     </>
   );
 }

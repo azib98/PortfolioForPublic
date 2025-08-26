@@ -1,6 +1,6 @@
-.vip-navbar {
-  background: rgba(27, 38, 59, 0.8); /* semi-transparent */
-  backdrop-filter: blur(10px); /* glass effect */
+/* .vip-navbar {
+  background: rgba(27, 38, 59, 0.8);
+  backdrop-filter: blur(10px);
   transition: all 0.3s ease;
 }
 
@@ -42,4 +42,4 @@
 .nav-link:hover::after,
 .nav-link.active::after {
   width: 100%;
-}
+} */

@@ -1,0 +1,45 @@
+/* Portfolio Section */
+.portfolio-section {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  padding: 4rem 2rem;
+  min-height: 100vh;
+}
+
+/* Section Heading */
+.gradient-text {
+  background: linear-gradient(90deg, #00ffff, #00ff99);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+/* Portfolio Container (cards layout) */
+.portfolio-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+  .portfolio-container {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .flip-container {
+    flex: 1 1 calc(50% - 1.5rem); /* 2 cards per row */
+  }
+}
+
+@media (max-width: 768px) {
+  .flip-container {
+    flex: 1 1 100%; /* full width on mobile */
+  }
+}

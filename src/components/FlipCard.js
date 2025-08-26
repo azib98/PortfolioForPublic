@@ -1,34 +1,23 @@
 import React from "react";
+import "../components/FlipCard.css";
 
 function FlipCard({ title, description, footer, images, handleOpenModal }) {
   return (
-    <div className="flip-container flex-1 p-3 text-white d-flex justify-content-center align-items-center">
-      <div className="flip-card text-white">
-        <div className="flip-card-front heading d-flex flex-column justify-content-center align-items-center">
-          <h4>{title}</h4>
-          <p
-            style={{
-              fontSize: "0.8rem",
-              textAlign: "center",
-              marginTop: "0.5rem",
-            }}
-          >
-            {description}
-          </p>
-          <div
-            className="card-footer mt-2 text-center"
-            style={{ fontSize: "0.7rem", color: "#ccc" }}
-          >
-            {footer}
-          </div>
+    <div className="flip-container">
+      <div className="flip-card">
+        {/* Front Side */}
+        <div className="flip-card-front">
+          <h4 className="mb-2">{title}</h4>
+          <p className="flip-desc">{description}</p>
+          <div className="flip-footer">{footer}</div>
         </div>
 
-        <div className="flip-card-back bg-dark d-flex justify-content-center align-items-center">
+        {/* Back Side */}
+        <div className="flip-card-back">
           <img
             src={images[0]}
             alt={`${title} Preview`}
-            className="img-fluid"
-            style={{ cursor: "pointer", maxHeight: "100%" }}
+            className="flip-img"
             onClick={() => handleOpenModal(images, title)}
           />
         </div>

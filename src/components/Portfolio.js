@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import FlipCard from "../components/FlipCard"; // adjust path if needed
-import "@fontsource/roboto"; // Defaults to weight 400
+import FlipCard from "./FlipCard";
+import "@fontsource/roboto";
 import atelierP1 from "../assests/atelier360/1.png";
 import atelierP2 from "../assests/atelier360/2.png";
 import atelierP3 from "../assests/atelier360/3.png";
@@ -69,7 +69,7 @@ import markyP4 from "../assests/markytech/4.png";
 import markyP5 from "../assests/markytech/5.png";
 import markyP6 from "../assests/markytech/6.png";
 
-import "../App.css";
+import "../components/Portfolio.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
@@ -93,11 +93,9 @@ function App() {
   const handleCloseModal = () => setShowModal(false);
 
   return (
-    // Inside App() return
-
-    <div className="d-flex flex-column vh-100 p-0 main">
-      {/* First row */}
-      <div className="d-flex flex-grow-1">
+    <section className="portfolio-section gradient-bg py-5">
+      <div className="portfolio-container">
+        {/* Example FlipCards */}
         <FlipCard
           title="ATELIER 360"
           description="Responsive website showcasing architecture, interior, and landscape projects with interactive gallery."
@@ -155,9 +153,9 @@ function App() {
           handleOpenModal={handleOpenModal}
         />
       </div>
+      <div className="portfolio-container">
+        {/* Example FlipCards */}
 
-      {/* Second row */}
-      <div className="d-flex flex-grow-1">
         <FlipCard
           title="GREEK TIME"
           description="Responsive WordPress website for a Greek restaurant with online menu and ordering functionality."
@@ -207,6 +205,8 @@ function App() {
         />
       </div>
 
+      {/* Modal */}
+
       <Modal show={showModal} onHide={handleCloseModal} size="xl" centered>
         <Modal.Header closeButton>
           <Modal.Title>{modalTitle}</Modal.Title>
@@ -233,10 +233,7 @@ function App() {
           <p className="mt-3">{modalDescription}</p>
         </Modal.Body>
       </Modal>
-      <footer className="footer text-center">
-        Azib Tanveer &copy; {new Date().getFullYear()}
-      </footer>
-    </div>
+    </section>
   );
 }
 

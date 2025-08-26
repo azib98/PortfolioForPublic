@@ -152,3 +152,129 @@
     0 0 60px #00ffff;
   transform: scale(1.1);
 }
+.floating-tech-left {
+  position: fixed;
+  top: 50%;
+  left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transform: translateY(-50%);
+  z-index: 1000;
+}
+
+.tech-icon {
+  color: #61dafb; /* React blue as example */
+  transition:
+    transform 0.3s,
+    color 0.3s;
+  cursor: default;
+  animation: float 4s ease-in-out infinite;
+}
+
+.tech-icon:hover {
+  transform: scale(1.2);
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.floating-tech-left {
+  position: fixed;
+  top: 50%;
+  left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transform: translateY(-50%);
+  z-index: 1000;
+}
+
+.tech-icon {
+  color: #61dafb; /* You can customize per icon if you want */
+  transition:
+    transform 0.3s,
+    color 0.3s;
+  cursor: default;
+  animation: float 4s ease-in-out infinite;
+}
+
+.tech-icon:hover {
+  transform: scale(1.2);
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+.floating-tech-left {
+  position: fixed;
+  top: 50%;
+  left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transform: translateY(-50%);
+  z-index: 1000;
+}
+
+.tech-icon {
+  color: #61dafb; /* React blue as example */
+  transition:
+    transform 0.3s,
+    color 0.3s;
+  cursor: default;
+  animation: float 4s ease-in-out infinite;
+}
+
+.tech-icon:hover {
+  transform: scale(1.2);
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.floating-social {
+  position: fixed;
+  top: 50%;
+  right: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transform: translateY(-50%);
+  z-index: 1000;
+}
+
+.social-icon {
+  color: white;
+  transition:
+    transform 0.3s,
+    color 0.3s;
+}
+
+.social-icon:hover {
+  color: #0a66c2; /* LinkedIn blue or GitHub white */
+  transform: scale(1.2);
+}
+.row.g-4 {
+  gap: 2rem;
+}
