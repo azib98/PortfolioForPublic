@@ -198,7 +198,7 @@ function App() {
         />
         <FlipCard
           title="MARKYTECH"
-          description="Company portfolio website built with a custom WordPress theme, responsive design, and performance optimization."
+          description="sadadasdsCompany portfolio website built with a custom WordPress theme, responsive design, and performance optimization."
           footer="Web Development | WordPress | Custom Theme | Portfolio"
           images={[markyP1, markyP2, markyP3, markyP4, markyP5, markyP6]}
           handleOpenModal={handleOpenModal}
